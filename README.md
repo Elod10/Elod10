@@ -20,7 +20,7 @@ Prochains passages, itinéraires, fiabilité des lignes et alertes, dans une web
 11 widgets de prochains passages, sans clé ni compte.
 [Télécharger la dernière version](https://github.com/Elod10/traceo-live/releases/latest)
 
-## 🛠️ Technos
+## Technos
 
 Python · JavaScript · Kotlin · HTML/CSS · Docker
 
